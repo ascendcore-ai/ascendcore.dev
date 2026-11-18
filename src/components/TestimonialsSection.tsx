@@ -43,7 +43,7 @@ const TestimonialsSection = () => {
             Trusted by <span className="text-gradient">Industry Leaders</span>
           </h2>
           <p className="text-muted-foreground text-lg">
-            See what our clients say about working with AscendCore.ai
+            See what our clients say about working with AscendCore
           </p>
         </div>
 

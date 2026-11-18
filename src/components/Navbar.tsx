@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import AscendCoreLogo from "@/components/AscendCoreLogo";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -33,13 +34,8 @@ const Navbar = () => {
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-2 group">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-sm">A</span>
-            </div>
-            <span className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors">
-              AscendCore<span className="text-primary">.ai</span>
-            </span>
+          <a href="#" aria-label="AscendCore home">
+            <AscendCoreLogo size="md" />
           </a>
 
           {/* Desktop Navigation */}

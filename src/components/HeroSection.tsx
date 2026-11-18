@@ -39,7 +39,7 @@ const HeroSection = () => {
 
           {/* Subheadline */}
           <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            AscendCore.ai builds cutting-edge software products with elite engineering talent. 
+            AscendCore builds cutting-edge software products with elite engineering talent. 
             We combine speed, precision, and innovation to deliver exceptional solutions that give your business a competitive edge.
           </p>
 

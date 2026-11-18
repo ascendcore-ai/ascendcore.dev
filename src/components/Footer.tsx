@@ -1,12 +1,14 @@
 import { Linkedin, Twitter, Github } from "lucide-react";
+import AscendCoreLogo from "@/components/AscendCoreLogo";
 
 const Footer = () => {
   const links = {
     products: [
-      { name: "NeuralFlow", href: "#" },
-      { name: "InsightEngine", href: "#" },
-      { name: "CogniCore", href: "#" },
-      { name: "SecureAI", href: "#" },
+      { name: "Open Layout", href: "https://openlayout.ascendcore.dev" },
+      { name: "NeuralFlow", href: "#products" },
+      { name: "InsightEngine", href: "#products" },
+      { name: "CogniCore", href: "#products" },
+      { name: "SecureAI", href: "#products" },
     ],
     company: [
       { name: "About Us", href: "#about" },
@@ -33,13 +35,8 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-6 gap-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <a href="#" className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-sm">A</span>
-              </div>
-              <span className="text-lg font-semibold">
-                AscendCore<span className="text-primary">.ai</span>
-              </span>
+            <a href="#" aria-label="AscendCore home" className="inline-block mb-4">
+              <AscendCoreLogo size="md" />
             </a>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6 max-w-xs">
               Building the future of enterprise AI. Intelligent solutions that transform how businesses operate.
@@ -80,7 +77,7 @@ const Footer = () => {
         {/* Bottom */}
         <div className="mt-16 pt-8 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2024 AscendCore.ai. All rights reserved.
+            © 2024 AscendCore. All rights reserved.
           </p>
           <p className="text-sm text-muted-foreground">
             Built with intelligence, powered by innovation.

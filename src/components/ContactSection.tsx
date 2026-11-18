@@ -24,7 +24,7 @@ const ContactSection = () => {
                 Ready to <span className="text-gradient">Transform</span> Your Business?
               </h2>
               <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-                Schedule a demo with our team and discover how AscendCore.ai can accelerate your AI journey. 
+                Schedule a demo with our team and discover how AscendCore can accelerate your AI journey. 
                 We'll analyze your use case and show you a tailored solution.
               </p>
 
