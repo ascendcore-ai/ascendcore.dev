@@ -4,7 +4,7 @@ import { Brain, Workflow, LineChart, Shield, FileText, ArrowRight, ExternalLink 
 const featuredProduct = {
   name: "Open Layout",
   badge: "Flagship Product · Live Beta",
-  href: "https://openlayout.ascendcore.dev",
+  href: "https://openlayout.dev",
   description:
     "Figma-like visual PDF template designer and sub-50ms Rust + Typst document generation API. Bind dynamic JSON schemas, reconstruct legacy PDFs with Gemini AI, and automate Bills of Lading, invoices, and reports at scale.",
   highlights: [

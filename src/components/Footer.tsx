@@ -4,7 +4,7 @@ import AscendCoreLogo from "@/components/AscendCoreLogo";
 const Footer = () => {
   const links = {
     products: [
-      { name: "Open Layout", href: "https://openlayout.ascendcore.dev" },
+      { name: "Open Layout", href: "https://openlayout.dev" },
       { name: "NeuralFlow", href: "#products" },
       { name: "InsightEngine", href: "#products" },
       { name: "CogniCore", href: "#products" },
