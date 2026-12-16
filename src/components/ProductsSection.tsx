@@ -1,21 +1,76 @@
 import { Button } from "@/components/ui/button";
-import { Brain, Workflow, LineChart, Shield, FileText, ArrowRight, ExternalLink } from "lucide-react";
+import { Brain, Workflow, LineChart, Shield, ArrowRight, ExternalLink } from "lucide-react";
 
-const featuredProduct = {
-  name: "Open Layout",
-  badge: "Flagship Product · Live Beta",
-  href: "https://openlayout.dev",
-  description:
-    "Figma-like visual PDF template designer and sub-50ms Rust + Typst document generation API. Bind dynamic JSON schemas, reconstruct legacy PDFs with Gemini AI, and automate Bills of Lading, invoices, and reports at scale.",
-  highlights: [
-    "Rust + Typst (~15ms)",
-    "Visual Canvas",
-    "AI PDF Import",
-    "REST API & MCP",
-    "Zero Data Retention",
-  ],
-  icon: FileText,
-};
+const OpenLayoutLogoMark = ({ className = "" }: { className?: string }) => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    className={className}
+    aria-hidden="true"
+  >
+    <rect x="3" y="3" width="7" height="7" />
+    <rect x="14" y="3" width="7" height="7" />
+    <rect x="14" y="14" width="7" height="7" />
+    <rect x="3" y="14" width="7" height="7" />
+  </svg>
+);
+
+const featuredProducts = [
+  {
+    name: "Open Layout",
+    badge: "Flagship Product · Live Beta",
+    href: "https://openlayout.dev",
+    description:
+      "Figma-like visual PDF template designer and sub-50ms Rust + Typst document generation API. Bind dynamic JSON schemas, reconstruct legacy PDFs with Gemini AI, and automate Bills of Lading, invoices, and reports at scale.",
+    highlights: [
+      "Rust + Typst (~15ms)",
+      "Visual Canvas",
+      "AI PDF Import",
+      "REST API & MCP",
+      "Zero Data Retention",
+    ],
+    logo: (
+      <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+        <OpenLayoutLogoMark className="w-7 h-7 text-primary" />
+      </div>
+    ),
+    primaryCtaLabel: "Launch Open Layout",
+    secondaryCta: {
+      label: "Browse 16 Templates",
+      href: "https://openlayout.dev/templates",
+    },
+  },
+  {
+    name: "StackCrafter",
+    badge: "Featured Product · Live",
+    href: "https://stackcrafter.app",
+    description:
+      "Visually configure and download zero-bloat, production-ready TypeScript boilerplates and Nx monorepos. Powered by Next.js 15, NestJS, Better-Auth, Prisma, and Drizzle with instant in-memory compilation.",
+    highlights: [
+      "Next.js 15 + NestJS",
+      "Visual Stack Builder",
+      "Prisma & Drizzle",
+      "Better-Auth & JWT",
+      "Nx Monorepo",
+    ],
+    logo: (
+      <img
+        src="/logos/stackcrafter.png"
+        alt="StackCrafter logo"
+        className="w-14 h-14 rounded-xl object-cover group-hover:scale-110 transition-transform duration-300"
+      />
+    ),
+    primaryCtaLabel: "Launch StackCrafter",
+    secondaryCta: {
+      label: "Open Stack Builder",
+      href: "https://stackcrafter.app/builder",
+    },
+  },
+];
 
 const products = [
   {
@@ -66,31 +121,34 @@ const ProductsSection = () => {
           </p>
         </div>
 
-        {/* Featured Product: Open Layout */}
-        <div className="max-w-5xl mx-auto mb-8">
-          <div className="group glass-card p-8 border-primary/30 hover:border-primary/60 transition-all duration-500">
-            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-              <div className="space-y-4 max-w-2xl">
-                <div className="flex flex-wrap items-center gap-3">
-                  <div className="w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center">
-                    <featuredProduct.icon className="w-6 h-6 text-primary" />
-                  </div>
-                  <div>
-                    <span className="inline-block text-xs font-semibold uppercase tracking-wider text-primary bg-primary/10 px-2.5 py-0.5 rounded-full mb-1">
-                      {featuredProduct.badge}
-                    </span>
-                    <h3 className="text-2xl font-bold group-hover:text-primary transition-colors">
-                      {featuredProduct.name}
-                    </h3>
-                  </div>
+        {/* Featured Products (2-Column Grid) */}
+        <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto mb-6">
+          {featuredProducts.map((product, index) => (
+            <div
+              key={product.name}
+              className="group glass-card p-8 border-primary/30 hover:border-primary/60 transition-all duration-500 hover:-translate-y-1 flex flex-col justify-between"
+              style={{ animationDelay: `${index * 0.1}s` }}
+            >
+              <div>
+                {/* Logo & Badge */}
+                <div className="flex items-center justify-between gap-4 mb-6">
+                  {product.logo}
+                  <span className="inline-block text-xs font-semibold uppercase tracking-wider text-primary bg-primary/10 px-2.5 py-1 rounded-full">
+                    {product.badge}
+                  </span>
                 </div>
 
-                <p className="text-muted-foreground leading-relaxed">
-                  {featuredProduct.description}
+                {/* Content */}
+                <h3 className="text-xl font-semibold mb-3 group-hover:text-primary transition-colors">
+                  {product.name}
+                </h3>
+                <p className="text-muted-foreground mb-5 leading-relaxed">
+                  {product.description}
                 </p>
 
-                <div className="flex flex-wrap gap-2">
-                  {featuredProduct.highlights.map((tag) => (
+                {/* Highlights */}
+                <div className="flex flex-wrap gap-2 mb-6">
+                  {product.highlights.map((tag) => (
                     <span
                       key={tag}
                       className="text-xs px-2.5 py-1 rounded-md bg-muted/60 border border-border text-muted-foreground"
@@ -101,29 +159,33 @@ const ProductsSection = () => {
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
-                <Button asChild size="lg" className="gap-2">
+              {/* CTAs */}
+              <div className="flex flex-wrap items-center gap-4 pt-2">
+                <Button asChild size="sm" className="gap-2">
                   <a
-                    href={featuredProduct.href}
+                    href={product.href}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Launch Open Layout
+                    {product.primaryCtaLabel}
                     <ExternalLink className="w-4 h-4" />
                   </a>
                 </Button>
-                <Button variant="outline" asChild>
-                  <a
-                    href={`${featuredProduct.href}/templates`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Browse 16 Templates
-                  </a>
-                </Button>
+                {product.secondaryCta && (
+                  <Button variant="ghost" asChild className="group/btn p-0 h-auto text-primary hover:text-primary">
+                    <a
+                      href={product.secondaryCta.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {product.secondaryCta.label}
+                      <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover/btn:translate-x-1" />
+                    </a>
+                  </Button>
+                )}
               </div>
             </div>
-          </div>
+          ))}
         </div>
 
         {/* Products Grid */}

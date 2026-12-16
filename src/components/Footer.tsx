@@ -5,6 +5,7 @@ const Footer = () => {
   const links = {
     products: [
       { name: "Open Layout", href: "https://openlayout.dev" },
+      { name: "StackCrafter", href: "https://stackcrafter.app" },
       { name: "NeuralFlow", href: "#products" },
       { name: "InsightEngine", href: "#products" },
       { name: "CogniCore", href: "#products" },
@@ -63,6 +64,9 @@ const Footer = () => {
                   <li key={item.name}>
                     <a
                       href={item.href}
+                      {...(item.href.startsWith("http")
+                        ? { target: "_blank", rel: "noopener noreferrer" }
+                        : {})}
                       className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                     >
                       {item.name}

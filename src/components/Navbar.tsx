@@ -16,11 +16,11 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { name: "Products", href: "#products" },
-    { name: "Capabilities", href: "#capabilities" },
-    { name: "Use Cases", href: "#use-cases" },
-    { name: "About", href: "#about" },
-    { name: "Blog", href: "#blog" },
+    { name: "Products", href: "/#products" },
+    { name: "Capabilities", href: "/#capabilities" },
+    { name: "Use Cases", href: "/#use-cases" },
+    { name: "About", href: "/#about" },
+    { name: "Blog", href: "/#blog" },
   ];
 
   return (
@@ -34,7 +34,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <a href="#" aria-label="AscendCore home">
+          <a href="/" aria-label="AscendCore home">
             <AscendCoreLogo size="md" />
           </a>
 

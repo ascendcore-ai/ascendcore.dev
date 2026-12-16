@@ -1,29 +1,7 @@
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Clock } from "lucide-react";
-
-const articles = [
-  {
-    title: "The Future of Enterprise AI: Trends to Watch in 2024",
-    excerpt: "Explore the emerging technologies and methodologies that will shape AI adoption in the enterprise.",
-    category: "Industry Insights",
-    readTime: "8 min read",
-    date: "Dec 1, 2024",
-  },
-  {
-    title: "Building Scalable ML Pipelines: A Technical Deep Dive",
-    excerpt: "Learn best practices for designing machine learning infrastructure that grows with your needs.",
-    category: "Engineering",
-    readTime: "12 min read",
-    date: "Nov 28, 2024",
-  },
-  {
-    title: "AI Ethics in Practice: Our Framework for Responsible Development",
-    excerpt: "How AscendCore approaches ethical considerations in AI product development.",
-    category: "Company",
-    readTime: "6 min read",
-    date: "Nov 25, 2024",
-  },
-];
+import { articles } from "@/data/blogArticles";
 
 const BlogSection = () => {
   return (
@@ -42,24 +20,34 @@ const BlogSection = () => {
               Thoughts on AI, technology, and building the future
             </p>
           </div>
-          <Button variant="outline" className="group">
-            View All
-            <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+          <Button variant="outline" className="group" asChild>
+            <Link to="/blog">
+              View All
+              <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+            </Link>
           </Button>
         </div>
 
         {/* Articles Grid */}
         <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          {articles.map((article, index) => (
-            <article
-              key={article.title}
-              className="group glass-card overflow-hidden hover:border-primary/30 transition-all duration-300 cursor-pointer"
+          {articles.map((article) => (
+            <Link
+              key={article.slug}
+              to={`/blog/${article.slug}`}
+              className="group glass-card overflow-hidden hover:border-primary/30 transition-all duration-300 block"
             >
-              {/* Placeholder Image */}
-              <div className="h-48 bg-gradient-to-br from-primary/10 via-secondary/5 to-accent/10 relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
+              <article>
+              {/* Cover Image */}
+              <div className="h-48 bg-muted/30 relative overflow-hidden">
+                <img
+                  src={article.image}
+                  alt={article.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/20 to-transparent" />
                 <div className="absolute bottom-4 left-4">
-                  <span className="text-xs font-medium px-3 py-1 rounded-full bg-primary/20 text-primary">
+                  <span className="text-xs font-medium px-3 py-1 rounded-full bg-primary/20 backdrop-blur-sm text-primary">
                     {article.category}
                   </span>
                 </div>
@@ -81,7 +69,8 @@ const BlogSection = () => {
                   </span>
                 </div>
               </div>
-            </article>
+              </article>
+            </Link>
           ))}
         </div>
       </div>
