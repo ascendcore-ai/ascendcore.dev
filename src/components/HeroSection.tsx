@@ -45,12 +45,14 @@ const HeroSection = () => {
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in" style={{ animationDelay: '0.3s' }}>
-            <Button variant="hero" size="xl" className="group">
-              Explore Products
-              <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+            <Button variant="hero" size="xl" className="group" asChild>
+              <a href="/#products">
+                Explore Products
+                <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+              </a>
             </Button>
-            <Button variant="hero-outline" size="xl">
-              Request Demo
+            <Button variant="hero-outline" size="xl" asChild>
+              <a href="/#contact">Request Demo</a>
             </Button>
           </div>
 

@@ -56,8 +56,8 @@ const Navbar = () => {
             <Button variant="ghost" size="sm">
               Sign In
             </Button>
-            <Button variant="hero" size="sm">
-              Request Demo
+            <Button variant="hero" size="sm" asChild>
+              <a href="/#contact">Request Demo</a>
             </Button>
           </div>
 
@@ -88,7 +88,11 @@ const Navbar = () => {
                 <Button variant="ghost" className="justify-start">
                   Sign In
                 </Button>
-                <Button variant="hero">Request Demo</Button>
+                <Button variant="hero" asChild>
+                  <a href="/#contact" onClick={() => setIsMobileMenuOpen(false)}>
+                    Request Demo
+                  </a>
+                </Button>
               </div>
             </div>
           </div>
