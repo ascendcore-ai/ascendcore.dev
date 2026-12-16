@@ -11,6 +11,10 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+infra/bin
+infra/Pulumi.*.yaml
+!infra/Pulumi.production.yaml.example
 
 # Editor directories and files
 .vscode/*

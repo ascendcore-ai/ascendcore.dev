@@ -1,0 +1,11 @@
+config:
+  gcp:project: ascendcore-517914
+  gcp:region: us-central1
+  ascendcore-dev-infra:expectedGcpProject: ascendcore-517914
+  ascendcore-dev-infra:allowedOrigins: https://ascendcore.dev
+  ascendcore-dev-infra:resendFromEmail: AscendCore <noreply@ascendcore.dev>
+  ascendcore-dev-infra:resendToEmail: team@ascendcore.dev
+  ascendcore-dev-infra:maxInstances: "2"
+  # Set secrets using Pulumi CLI:
+  # pulumi config set --secret resendApiKey "re_xxxxxxxxx"
+  # pulumi config set --secret turnstileSecretKey "0x4xxxxxxx"  (optional)

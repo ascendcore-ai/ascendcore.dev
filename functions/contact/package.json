@@ -1,0 +1,17 @@
+{
+  "name": "ascendcore-contact-function",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "functions-framework --target=contactForm",
+    "test": "node --test index.test.mjs"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.4.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

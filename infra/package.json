@@ -1,0 +1,20 @@
+{
+  "name": "@ascendcore/infra",
+  "version": "1.0.0",
+  "description": "Pulumi GCP Cloud Functions v2 infrastructure for ascendcore.dev",
+  "main": "index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "preview": "pulumi preview",
+    "up": "pulumi up",
+    "destroy": "pulumi destroy"
+  },
+  "dependencies": {
+    "@pulumi/gcp": "^8.18.0",
+    "@pulumi/pulumi": "^3.150.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.3"
+  }
+}
