@@ -1,24 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Brain, Workflow, LineChart, Shield, ArrowRight, ExternalLink } from "lucide-react";
 
-const OpenLayoutLogoMark = ({ className = "" }: { className?: string }) => (
-  <svg
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2.5"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className={className}
-    aria-hidden="true"
-  >
-    <rect x="3" y="3" width="7" height="7" />
-    <rect x="14" y="3" width="7" height="7" />
-    <rect x="14" y="14" width="7" height="7" />
-    <rect x="3" y="14" width="7" height="7" />
-  </svg>
-);
-
 const featuredProducts = [
   {
     name: "Open Layout",
@@ -34,9 +16,11 @@ const featuredProducts = [
       "Zero Data Retention",
     ],
     logo: (
-      <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-        <OpenLayoutLogoMark className="w-7 h-7 text-primary" />
-      </div>
+      <img
+        src="/logos/openlayout.png"
+        alt="Open Layout logo"
+        className="w-14 h-14 rounded-xl object-cover group-hover:scale-110 transition-transform duration-300"
+      />
     ),
     primaryCtaLabel: "Launch Open Layout",
     secondaryCta: {
