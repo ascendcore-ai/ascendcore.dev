@@ -1,15 +1,15 @@
 import { Button } from "@/components/ui/button";
-import { Brain, Workflow, LineChart, Shield, ArrowRight, ExternalLink } from "lucide-react";
+import { Brain, Workflow, LineChart, Shield, ArrowRight, ExternalLink, Clock } from "lucide-react";
 
 const featuredProducts = [
   {
     name: "Open Layout",
-    badge: "Flagship Product · Live Beta",
+    badge: "Flagship Product · Live",
     href: "https://openlayout.dev",
     description:
-      "Figma-like visual PDF template designer and sub-50ms Rust + Typst document generation API. Bind dynamic JSON schemas, reconstruct legacy PDFs with Gemini AI, and automate Bills of Lading, invoices, and reports at scale.",
+      "Figma-like visual PDF template designer and sub-10ms Rust + Typst document generation API. Bind dynamic JSON schemas, reconstruct legacy PDFs with Gemini AI, and automate Bills of Lading, invoices, and reports at scale.",
     highlights: [
-      "Rust + Typst (~15ms)",
+      "Rust + Typst (<10ms)",
       "Visual Canvas",
       "AI PDF Import",
       "REST API & MCP",
@@ -24,7 +24,7 @@ const featuredProducts = [
     ),
     primaryCtaLabel: "Launch Open Layout",
     secondaryCta: {
-      label: "Browse 16 Templates",
+      label: "Browse 26 Templates",
       href: "https://openlayout.dev/templates",
     },
   },
@@ -172,32 +172,39 @@ const ProductsSection = () => {
           ))}
         </div>
 
-        {/* Products Grid */}
+        {/* Upcoming Products Grid */}
         <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
           {products.map((product, index) => (
             <div
               key={product.name}
-              className="group glass-card p-8 hover:border-primary/30 transition-all duration-500 hover:-translate-y-1"
+              className="group glass-card p-8 border-border/60 hover:border-primary/30 transition-all duration-500 hover:-translate-y-1 flex flex-col justify-between"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              {/* Icon */}
-              <div className={`w-14 h-14 rounded-xl ${product.iconBgClass} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                <product.icon className={`w-7 h-7 ${product.iconColorClass}`} />
+              <div>
+                {/* Icon & Coming Soon Badge */}
+                <div className="flex items-center justify-between gap-4 mb-6">
+                  <div className={`w-14 h-14 rounded-xl ${product.iconBgClass} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
+                    <product.icon className={`w-7 h-7 ${product.iconColorClass}`} />
+                  </div>
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2.5 py-1 rounded-full">
+                    <Clock className="w-3 h-3" />
+                    Coming Soon
+                  </span>
+                </div>
+
+                {/* Content */}
+                <h3 className="text-xl font-semibold mb-3 group-hover:text-primary transition-colors">
+                  {product.name}
+                </h3>
+                <p className="text-muted-foreground mb-6 leading-relaxed">
+                  {product.description}
+                </p>
               </div>
 
-              {/* Content */}
-              <h3 className="text-xl font-semibold mb-3 group-hover:text-primary transition-colors">
-                {product.name}
-              </h3>
-              <p className="text-muted-foreground mb-6 leading-relaxed">
-                {product.description}
-              </p>
-
-              {/* CTA */}
-              <Button variant="ghost" className="group/btn p-0 h-auto text-primary hover:text-primary">
-                Learn More
-                <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover/btn:translate-x-1" />
-              </Button>
+              {/* Status Footer */}
+              <div className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground/80 select-none">
+                <span>In active development</span>
+              </div>
             </div>
           ))}
         </div>
