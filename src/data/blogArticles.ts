@@ -45,7 +45,7 @@ export const articles: BlogArticle[] = [
       {
         heading: "Key Shifts Defining Enterprise Adoption",
         paragraphs: [
-          "Across logistics, finance, healthcare, and developer tooling, four architectural patterns are emerging as standard practice:",
+          "Across SaaS, finance, healthcare, and developer tooling, four architectural patterns are emerging as standard practice:",
         ],
         bullets: [
           "Schema-First Structured Outputs: Replacing brittle prompt parsing with typed JSON contracts and validation layers so downstream APIs can consume model outputs safely.",

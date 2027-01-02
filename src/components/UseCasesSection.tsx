@@ -1,12 +1,12 @@
-import { Truck, Building2, Headphones, PieChart } from "lucide-react";
+import { FileText, Building2, Headphones, PieChart } from "lucide-react";
 
 const useCases = [
   {
-    icon: Truck,
-    industry: "Logistics & Supply Chain",
-    problem: "Inefficient route planning and inventory forecasting",
-    solution: "AI-powered demand prediction and dynamic route optimization",
-    outcome: "40% reduction in operational costs",
+    icon: FileText,
+    industry: "SaaS & Document Automation",
+    problem: "Slow, brittle headless-browser PDF pipelines for invoices and reports",
+    solution: "Visual template authoring with sub-10ms compiled API rendering",
+    outcome: "100x faster document generation at a fraction of infrastructure cost",
   },
   {
     icon: Building2,

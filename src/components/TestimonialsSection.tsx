@@ -2,10 +2,10 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    quote: "AscendCore's AI solutions transformed our supply chain operations. We've seen a 40% improvement in efficiency within the first quarter.",
+    quote: "Replacing our headless browser PDF pipeline with AscendCore's tooling cut render times from seconds to milliseconds and simplified our entire billing workflow.",
     author: "Jennifer Walsh",
-    role: "VP of Operations",
-    company: "Global Logistics Inc.",
+    role: "VP of Engineering",
+    company: "CloudScale Systems",
     initials: "JW",
   },
   {
