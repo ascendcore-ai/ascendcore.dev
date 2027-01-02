@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Brain, Workflow, LineChart, Shield, ArrowRight, ExternalLink, Clock } from "lucide-react";
+import { Brain, Shield, ArrowRight, ExternalLink, Clock } from "lucide-react";
 
 const featuredProducts = [
   {
@@ -7,7 +7,7 @@ const featuredProducts = [
     badge: "Flagship Product · Live",
     href: "https://openlayout.dev",
     description:
-      "Figma-like visual PDF template designer and sub-10ms Rust + Typst document generation API. Bind dynamic JSON schemas, reconstruct legacy PDFs with Gemini AI, and automate Bills of Lading, invoices, and reports at scale.",
+      "Figma-like visual PDF template designer and sub-10ms Rust + Typst document generation API. Bind dynamic JSON schemas, reconstruct legacy PDFs with Gemini AI, and automate invoices, receipts, and reports at scale.",
     highlights: [
       "Rust + Typst (<10ms)",
       "Visual Canvas",
@@ -57,22 +57,6 @@ const featuredProducts = [
 ];
 
 const products = [
-  {
-    name: "NeuralFlow",
-    description:
-      "Built with precision engineering—intelligent workflow automation delivered at lightning speed without compromising quality.",
-    icon: Workflow,
-    iconBgClass: "bg-primary/10",
-    iconColorClass: "text-primary",
-  },
-  {
-    name: "InsightEngine",
-    description:
-      "Cutting-edge analytics platform crafted by senior engineers to transform complex data into clear, actionable insights.",
-    icon: LineChart,
-    iconBgClass: "bg-secondary/10",
-    iconColorClass: "text-secondary",
-  },
   {
     name: "CogniCore",
     description:

@@ -6,8 +6,6 @@ const Footer = () => {
     products: [
       { name: "Open Layout", href: "https://openlayout.dev" },
       { name: "StackCrafter", href: "https://stackcrafter.app" },
-      { name: "NeuralFlow", href: "#products" },
-      { name: "InsightEngine", href: "#products" },
       { name: "CogniCore", href: "#products" },
       { name: "SecureAI", href: "#products" },
     ],
